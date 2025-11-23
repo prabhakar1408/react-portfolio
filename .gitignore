@@ -23,3 +23,9 @@ yarn-debug.log*
 yarn-error.log*
 
 .vercel
+
+# Environment variables
+.env
+
+# Server node_modules
+server/node_modules/

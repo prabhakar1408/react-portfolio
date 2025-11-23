@@ -100,15 +100,20 @@ const contactConfig = {
     YOUR_EMAIL: "Prabhakarjha1408@gmail.com",
     YOUR_FONE: "+91 7417963162",
     description: "I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision. Feel free to reach out to me.",
-    // Web3Forms Configuration (Simple, free email service - no complex setup needed!)
-    // To get your access key:
-    // 1. Go to https://web3forms.com/
-    // 2. Enter your email: Prabhakarjha1408@gmail.com
-    // 3. Click "Get Access Key"
-    // 4. Check your email and copy the access key
-    // 5. Paste it below in WEB3FORMS_ACCESS_KEY
-    // That's it! No templates, no service setup, just works!
-    WEB3FORMS_ACCESS_KEY: "cf226947-2635-4646-95fb-99a9867fae90", // ⚠️ REQUIRED: Get your free access key from https://web3forms.com/
+    // EmailJS Configuration - Send emails directly from frontend using your Gmail
+    // Setup instructions:
+    // 1. Go to https://www.emailjs.com/ and create a free account
+    // 2. Add Gmail service: Email Services > Add New Service > Gmail
+    // 3. Connect your Gmail account (prabhakarjha1408@gmail.com)
+    // 4. Create two email templates:
+    //    - Template 1 (Notification): Send to yourself when form is submitted
+    //    - Template 2 (Thank You): Send to the customer as confirmation
+    // 5. Copy your Service ID, Template IDs, and Public Key
+    // 6. Paste them below
+    EMAILJS_SERVICE_ID: "service_hbnb4xi", // Your EmailJS Service ID
+    EMAILJS_TEMPLATE_ID_NOTIFICATION: "template_47ly25t", // Template ID for notification email to you
+    EMAILJS_TEMPLATE_ID_THANKYOU: "template_u9hqdww", // Template ID for thank you email to customer
+    EMAILJS_PUBLIC_KEY: "7xG5io0PxMtY8iUsh", // Your EmailJS Public Key
 };
 
 const socialprofils = {
